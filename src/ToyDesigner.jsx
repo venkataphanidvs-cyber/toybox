@@ -92,7 +92,7 @@ export default function ToyDesigner() {
               <small>{prompt.length}/400 · No names, photos or personal information, please.</small>
               <p className="studio-label">Try an idea</p>
               <div className="studio-examples">
-                {examples.map(example => <button type="button" key={example} disabled={pending}
+                {examples.map(example => <button type="button" key={example} disabled={pending} aria-pressed={prompt === example}
                   onClick={() => setPrompt(example)}>{example}</button>)}
               </div>
               <button className="studio-generate" disabled={pending || !prompt.trim() || remaining === 0}>
