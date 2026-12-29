@@ -29,7 +29,7 @@ const PRODUCT_META = {
   4: { originalPrice: 899, discount: 22, emoji: '🧩', color: 'pink' }
 }
 
-const API_URL = 'http://localhost:5081/api/products'
+const API_URL = import.meta.env.DEV ? 'http://localhost:5081/api/products' : '/api/products'
 
 const categoriesList = [
   'All',

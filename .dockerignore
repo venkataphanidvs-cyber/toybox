@@ -1,0 +1,12 @@
+.git
+.vscode
+node_modules
+dist
+**/bin
+**/obj
+**/*.user
+**/*.log
+**/.env
+**/.env.*
+**/*.local
+ToyBox.Api/appsettings.Development.json
