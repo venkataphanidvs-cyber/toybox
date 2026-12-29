@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import './App.css'
+import ProductMedia from './ProductMedia'
 
 function ProductDetailsControls({ product, onAdd }) {
   const [qty, setQty] = useState(1)
@@ -390,10 +391,7 @@ function App() {
             <button className="back-btn" onClick={() => setSelectedProduct(null)}>← Back to Toys</button>
 
             <div className="pd-grid">
-              <div className={`product-image large ${selectedProduct.color}`}>
-                <div className="discount-badge">-{selectedProduct.discount}%</div>
-                <div className="toy-emoji">{selectedProduct.emoji}</div>
-              </div>
+              <ProductMedia key={selectedProduct.id} product={selectedProduct} />
 
               <div className="pd-info">
                 <h2>{selectedProduct.name}</h2>

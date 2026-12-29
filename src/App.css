@@ -488,3 +488,20 @@ footer {
     text-align: center;
   }
 }
+/* Interactive 3D product previews */
+.pd-media { flex: 0 0 420px; width: 420px; max-width: 100%; min-width: 0; }
+.pd-media .product-image.large { width: 100%; }
+.product-viewer-stage { background: radial-gradient(ellipse at 50% 25%, #f4f9ff, #d6e6f6 72%, #bbd3e8); isolation: isolate; }
+.product-viewer-stage model-viewer { display: block; width: 100%; height: 100%; --poster-color: transparent; }
+.product-viewer-stage .discount-badge { z-index: 2; }
+.product-viewer-loading { position: absolute; font-size: 14px; font-weight: 700; color: #45576e; pointer-events: none; }
+.product-viewer-label { position: absolute; bottom: 14px; left: 14px; color: #506c89; font-size: 10px; font-weight: 800; letter-spacing: .13em; pointer-events: none; }
+.view-3d-btn { width: 100%; margin-top: 12px; padding: 12px 16px; background: #fff; color: var(--accent); border: 1px solid var(--accent); border-radius: 12px; font-size: 15px; font-weight: 800; cursor: pointer; }
+.view-3d-btn:hover { background: #fff7f1; }
+.view-3d-btn:focus-visible { outline: 3px solid #ed9257; outline-offset: 3px; }
+.view-3d-hint { margin: 8px 0 0; text-align: center; font-size: 12px; color: #696969; }
+@media(max-width:900px){ .pd-media { flex: none; width: 100%; } }
+
+.product-viewer-stage.green { background: radial-gradient(ellipse at 50% 25%, #f7fff0, #d4ecd1 72%, #b8d8b4); }
+.product-viewer-stage.purple { background: radial-gradient(ellipse at 50% 25%, #faf7ff, #e4dcf7 72%, #cbbfea); }
+.product-viewer-stage.pink { background: radial-gradient(ellipse at 50% 25%, #fff7ed, #fae0ce 72%, #edc9b8); }
