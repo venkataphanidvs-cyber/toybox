@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import './App.css'
 import ProductMedia from './ProductMedia'
+import ToyDesigner from './ToyDesigner'
 
 function ProductDetailsControls({ product, onAdd }) {
   const [qty, setQty] = useState(1)
@@ -425,26 +426,7 @@ function App() {
 
       </section>
 
-      {/* AI Section */}
-      <section className="ai-section">
-
-        <div>
-          <p className="eyebrow">COMING SOON</p>
-
-          <h2>🤖 Meet ToyBox AI</h2>
-
-          <p>
-            Not sure what to buy? Tell us who you're shopping for,
-            what they like and your budget. ToyBox AI will help
-            you find the perfect toy.
-          </p>
-        </div>
-
-        <button>
-          Ask ToyBox AI →
-        </button>
-
-      </section>
+      <ToyDesigner />
 
       {/* Footer */}
       <footer>
